@@ -26,7 +26,8 @@ def prepare(destination):
     with tempfile.TemporaryDirectory(prefix=".pdfjs-", dir=destination.parent) as temporary:
         staging = Path(temporary)
         archive = staging / "release.zip"
-        with urlopen(URL, timeout=60) as response, archive.open("wb") as output:
+        # Avoid a cached GitHub redirect whose signed asset URL has already expired.
+        with urlopen(f"{URL}?download={time.time_ns()}", timeout=60) as response, archive.open("wb") as output:
             shutil.copyfileobj(response, output)
         if hashlib.sha256(archive.read_bytes()).hexdigest() != SHA256:
             raise ValueError("PDF.js checksum mismatch; existing viewer was not changed")
