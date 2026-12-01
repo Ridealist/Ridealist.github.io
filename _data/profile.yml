@@ -3,8 +3,9 @@
 avatar: "/assets/img/profile-presentation.jpg"
 avatar_alt: "Junbo Koh presenting at AIED 2026"
 
-# CV page. Embeds the Google Doc `google_doc` (the ID in docs.google.com/document/d/<ID>/edit),
-# so edits to the doc show up on the site without a rebuild. The doc must be shared as
+# CV page. Fetches the latest Google Docs PDF into the local PDF.js viewer on load/reload.
+# `google_doc` is the ID in docs.google.com/document/d/<ID>/edit. Keep section titles
+# formatted as headings for the PDF outline. The doc must be shared as
 # "Anyone with the link: Viewer". Falls back to a link to `url` if `google_doc` is empty.
 cv:
   google_doc: "1auzwc-Q_vVaauzkiWafKDxeKJFALhFyDsC5TkpGUNmA"

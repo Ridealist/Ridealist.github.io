@@ -85,6 +85,8 @@ exclude:
   - docs/
   - references/
   - tools/
+  - tests/
+  - scripts/
   - vendor/
   # Blog is hidden for now (files kept, not built)
   - blog.md
