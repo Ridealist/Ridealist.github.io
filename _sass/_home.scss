@@ -73,37 +73,60 @@
   }
 }
 
-.cv-embed {
-  // Wider than the text column, centered on the page (like the reference CV page)
+.cv-reader {
   position: relative;
   left: 50%;
-  display: block;
-  width: 1000px;
+  width: 1100px;
   max-width: calc(100vw - #{$spacing-unit});
-  height: 1000px;
-  max-height: calc(100vh - 120px);
-  min-height: 600px;
-  border: 1px solid $grey-color-light;
   transform: translateX(-50%);
 }
 
 .cv-actions {
-  // Same width and centering as .cv-embed, so the links line up with its right edge
-  position: relative;
-  left: 50%;
-  width: 1000px;
-  max-width: calc(100vw - #{$spacing-unit});
-  margin-bottom: 10px;
-  transform: translateX(-50%);
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 12px;
   font-size: $small-font-size;
   font-weight: 500;
-  text-align: right;
 
-  a {
+  a, button {
     color: $grey-color-dark;
 
     &:hover {
       color: $brand-color;
     }
+  }
+
+  button {
+    padding: 0;
+    border: 0;
+    background: none;
+    font: inherit;
+    cursor: pointer;
+
+    &:disabled {
+      opacity: 0.5;
+      cursor: wait;
+    }
+  }
+}
+
+.cv-status {
+  padding: 12px 16px;
+  border: 1px solid $grey-color-light;
+}
+
+.cv-embed {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: 80vh;
+  min-height: 500px;
+  border: 1px solid $grey-color-light;
+
+  &[hidden] {
+    display: none;
   }
 }

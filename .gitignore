@@ -30,6 +30,9 @@ codekit-config.json
 _asset_bundler_cache
 _site
 
+# Downloaded by scripts/prepare_pdfjs.py; included in the built site, not in Git.
+/assets/pdfjs/
+
 # IPython / notebook files
 *.ipynb
 

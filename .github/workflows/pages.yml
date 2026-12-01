@@ -31,10 +31,21 @@ jobs:
       - id: pages
         uses: actions/configure-pages@v6
 
+      - name: Check CV preparation and loader
+        run: |
+          python3 -B -m unittest discover -s tests -p 'test_*.py'
+          node --test tests/cv.test.cjs
+
+      - name: Prepare PDF.js
+        run: python3 scripts/prepare_pdfjs.py
+
       - name: Build
         run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
         env:
           JEKYLL_ENV: production
+
+      - name: Check generated viewer
+        run: diff -qr assets/pdfjs _site/assets/pdfjs
 
       # Internal links and images only; external sites are too flaky to block on.
       # The multi-categorical-classification post references notebook images that were never committed.
