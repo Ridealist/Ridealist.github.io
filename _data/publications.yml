@@ -274,7 +274,7 @@ unlisted:
     tags: [edutech]
     venue: "Target Journal: *British Journal of Educational Technology*"
     venue_short: "BJET"
-    status: "In progress"
+    status: "Under review"
 
   - id: "ai-interlocutor-mlj"
     title: "Generative AI as a Task Interlocutor in Task-Based Language Learning: Interactional Roles, Corrective Feedback, and L2 Development"
