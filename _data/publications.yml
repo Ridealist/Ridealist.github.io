@@ -272,27 +272,24 @@ unlisted:
     title: "When agentic AI holds back: Divergent learner engagement and experiences under bounded artificial agency"
     authors: "**Junbo Koh**, Minsun Cho, Jahyun Jeong, Yoomin Kim, Chanhui Kim, and Sunyoung Keum"
     tags: [edutech]
-    venue: "British Journal of Educational Technology"
+    venue: "Target Journal: *British Journal of Educational Technology*"
     venue_short: "BJET"
-    index: "SSCI · IF 13.0"
     status: "In progress"
 
   - id: "ai-interlocutor-mlj"
     title: "Generative AI as a Task Interlocutor in Task-Based Language Learning: Interactional Roles, Corrective Feedback, and L2 Development"
     authors: "YouJin Kim, Sak Lee, and **Junbo Koh**"
     tags: [edutech]
-    venue: "Modern Language Journal"
+    venue: "Target journal: *Modern Language Journal*"
     venue_short: "MLJ"
-    index: "SSCI · IF 4.5"
     status: "In progress"
 
   - id: "ai-interlocutor-system"
     title: "Generative AI as a Task Interlocutor: Effects of AI Interactional Roles on Collaborative Task Performance and L2 Learning"
     authors: "YouJin Kim, Sak Lee, and **Junbo Koh**"
     tags: [edutech]
-    venue: "System"
+    venue: "Target journal: *System*"
     venue_short: "System"
-    index: "SSCI · IF 8.0"
     status: "In progress"
 
   - id: "ai-roles-aaal27"
@@ -302,3 +299,10 @@ unlisted:
     venue: "AAAL 2027: American Association for Applied Linguistics Conference"
     venue_short: "AAAL"
     status: "Accepted"
+
+  - id: "slidecaster-herbology-jckm"
+    title: "Developing Content Structuring Strategies, Slide Templates, and a Content Quality Checklist for Generative AI-Based Herbology Microlearning"
+    authors: "Lim, C., Kwon, H., Byun, G., **Koh, J.**, Rah, H., Hong, J., & Kim, H."
+    tags: [edutech]
+    venue: "Target journal: *Journal of Convergence Korean Medicine*"
+    status: "Under review"

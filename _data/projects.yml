@@ -24,7 +24,7 @@
     - label: "Project Page"
       url: "https://ridealist.github.io/team-GSNU/en/"
   login_required: false
-  publications: [ai-interlocutor-mlj, ai-interlocutor-system, ai-roles-aaal27]
+  publications: [ai-roles-aaal27, ai-interlocutor-mlj, ai-interlocutor-system]
 
 - id: "easyphysics"
   title: "EasyPhysics"
@@ -46,4 +46,4 @@
     - label: "System Link"
       url: "https://slidecaster.pages.dev/en"
   login_required: true
-  publications: [slidecaster-aied26]
+  publications: [slidecaster-herbology-jckm, slidecaster-aied26]

@@ -47,7 +47,13 @@
     {%- endif %}
     <div class="pub-authors">{{ pub.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }}</div>
     <div class="pub-meta">
-      {%- if pub.venue %}<em class="pub-venue">{{ pub.venue }}</em>{% endif -%}
+      {%- if pub.venue %}
+        {%- if include.venue_markdown %}
+      <span class="pub-venue">{{ pub.venue | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>
+        {%- else %}
+      <em class="pub-venue">{{ pub.venue }}</em>
+        {%- endif %}
+      {%- endif -%}
       {%- if pub.index %}<span class="pub-index"> · {{ pub.index }}</span>{% endif -%}
       {%- if pub.status %}<span class="pub-status">{{ pub.status }}</span>{% endif -%}
       {%- if pub.note %}<span class="pub-note">{{ pub.note }}</span>{% endif -%}

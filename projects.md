@@ -42,12 +42,12 @@ hide_title: true
   </p>
   {%- endif %}
   {%- if project.publications.size > 0 %}
-  <h3 class="project-papers-heading">Related Papers</h3>
+  <h3 class="project-papers-heading">Related Works</h3>
     {%- comment -%} Unlisted papers are not on /publications/, so they get a full row here, text only {%- endcomment -%}
     {%- for pub_id in project.publications %}
       {%- for item in site.data.publications.unlisted %}
         {%- if item.id == pub_id %}
-    {% include publication.html publication=item anchor=false teaser=false %}
+    {% include publication.html publication=item anchor=false teaser=false venue_markdown=true %}
         {%- endif %}
       {%- endfor %}
     {%- endfor %}
@@ -59,7 +59,9 @@ hide_title: true
           {%- if item.id == pub_id %}
     <li>
       <a href="{{ '/publications/' | relative_url }}#{{ item.id }}">{{ item.title }}</a>
-      {%- if item.venue %}<span class="project-paper-venue">{{ item.venue }}</span>{% endif %}
+      {%- if item.venue %}
+      <span class="project-paper-venue">{% if key == "kci" %}{% assign journal_name = item.venue | split: ", " | first %}<em>{{ journal_name }}</em>{{ item.venue | remove_first: journal_name }}{% else %}{{ item.venue }}{% endif %}</span>
+      {%- endif %}
     </li>
           {%- endif %}
         {%- endfor %}
