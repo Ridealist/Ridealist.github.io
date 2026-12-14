@@ -14,6 +14,7 @@
       disablePreferences: true,
       enableScripting: false,
       annotationEditorMode: -1,
+      externalLinkTarget: 2, // PDF.js LinkTarget.BLANK opens external links in a new tab.
       sidebarViewOnLoad: window.matchMedia("(max-width: 600px)").matches ? 0 : 2,
       defaultZoomValue: "page-width",
       viewOnLoad: 1

@@ -103,5 +103,6 @@ test('configures only its own viewer, with readable desktop/mobile defaults', as
     assert.equal(app.options().defaultZoomValue, 'page-width');
     assert.equal(app.options().enableScripting, false);
     assert.equal(app.options().annotationEditorMode, -1);
+    assert.equal(app.options().externalLinkTarget, 2);
   }
 });

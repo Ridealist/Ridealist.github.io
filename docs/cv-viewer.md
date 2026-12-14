@@ -4,6 +4,8 @@ The browser fetches the public Google Docs PDF export, verifies its media type a
 
 The document's own heading outline supplies navigation. PDF scripting and annotation editing are disabled; zoom, search, links, printing, download, and accessible text layers use the upstream viewer. The outline starts open above 600px and closed on smaller screens. Edits are fetched on page load or **Reload CV**, not pushed into an already-open page. Google export availability, CORS policy, and caching remain external dependencies.
 
+External links inside the CV open in a new tab (`externalLinkTarget: 2`, PDF.js `LinkTarget.BLANK`); document outline and internal destinations remain in the viewer. PDF.js retains its default `noopener noreferrer nofollow` link attributes.
+
 ## Generated dependency
 
 - Mozilla PDF.js **6.5.438**, legacy generic build for broader browser compatibility.
