@@ -1,7 +1,7 @@
 ---
 published: true
 layout: posts
-title: '[객체지향의 사실과 오해] Ch1. 협력하는 객체들의 공동체'
+title: '[The Essence and Misconceptions of Object-Oriented Programming] Ch. 1. A Community of Collaborating Objects'
 categories: 
   - oop
 toc: true

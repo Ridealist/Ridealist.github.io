@@ -1,7 +1,7 @@
 ---
 published: true
 layout: posts
-title: 경사하강법(Gradient Descent) 파헤치기
+title: 'A Closer Look at Gradient Descent'
 categories: 
   - deeplearning
 ---

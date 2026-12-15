@@ -1,7 +1,7 @@
 ---
 published: true
 layout: posts
-title: "첫 포스팅 입니다. 설레네요."
+title: 'My First Post! I’m Excited.'
 categories:
   - etc
 ---
