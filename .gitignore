@@ -44,3 +44,6 @@ _site
 
 # Original papers, slides and posters (public copies live in assets/files/)
 /_publications/
+
+# Original Notion export; selected attachments live in assets/files/work-notes/.
+/Private & Shared/

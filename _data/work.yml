@@ -1,0 +1,244 @@
+# Historical activities from the supplied Notion resume, ordered by start date.
+# Omitted: missing images (Untitled 4–6), the AI challenge PPTX, and stale current-status claims.
+projects:
+  - id: roblox-agents
+    title: Generative Agents in Roblox (GEAR-UP)
+    period: "Started Aug 2023"
+    kind: Research & Development
+    description: A GPT-4 agent simulation for pre-service teacher training
+    role: "Development team · Prompt design · Database design · Inference optimization"
+    content: |
+      - Integrated user personas into LLM prompts and refined the prompts so each persona’s traits came through in dialogue.
+      - Built a BERT-based chatbot for the control group.
+      - Designed the DynamoDB schema and data collection process and worked on improving inference efficiency.
+      - Contributed as third author to a study on simulations in which pre-service teachers solve educational problems.
+    links:
+      - {label: "Project Website", url: "https://sites.google.com/view/gearup-ai/home"}
+      - {label: "Paper", url: "/publications/#gen-agent-teacher"}
+      - {label: GitHub, url: "https://github.com/Gen-Agents-Edu/gnerative_chatbot_3d"}
+
+  - id: debo-development
+    title: DEBO
+    period: "2023.05–08"
+    kind: Research & Development
+    description: A ChatGPT chatbot for practicing debate in English
+    role: "Development team · Debate strategy modeling · Voice interface · Data collection"
+    content: |
+      - Used LangChain to translate debate strategies into prompts.
+      - Built a voice-based debate chatbot by connecting speech recognition and text-to-speech tools to the ChatGPT API.
+      - Collected and managed research data in DynamoDB.
+      - Shared third authorship of a study on the potential and limitations of ChatGPT in debate education.
+    links:
+      - {label: "Paper", url: "/publications/#debo"}
+      - {label: GitHub, url: "https://github.com/codingchild2424/debate_bot"}
+
+  - id: picmuvie
+    title: PicMuvie
+    period: "2023.01–02"
+    kind: Development
+    description: A web app that generates templates for illustrated music videos
+    role: "Backend API · Automated Word document generation"
+    content: |
+      - Used python-docx to automate the creation of Word templates for illustrated music videos.
+      - Built an API with Django Ninja and automated its documentation.
+      - Developed a web data collection feature using the Naver API.
+    links:
+      - {label: "Live Demo", url: "https://picmuvie.zzolab.com/"}
+      - {label: GitHub, url: "https://github.com/teacher-coder/picture-muvie"}
+    materials:
+      - {label: "Document Generation Code", url: "https://github.com/teacher-coder/picture-muvie/blob/dev/backend/picture_muvie/docs.py"}
+
+  - id: teameet
+    title: Teameet
+    period: "2022.01–12"
+    kind: Project Management & Development
+    description: A platform for teachers to meet in person
+    role: "Website planning · Database design · Django REST API · Testing"
+    content: |
+      As part of the Coding Kkanbu team, I mapped out the site structure, prepared wireframes and feature specifications, and built the backend API server.
+
+      - Used Django REST Framework viewsets, custom actions, and serializers, centralizing validation in the serializers.
+      - Implemented JWT authentication, social login with Kakao and Google, and email verification.
+      - Built notifications using Django signals.
+      - Wrote unit tests using factory_boy and achieved at least 90% test coverage.
+      - Ranked first among contributors to the backend repository.
+    links:
+      - {label: GitHub, url: "https://github.com/coding-kkanbu/teameet_backend"}
+    materials:
+      - {label: "Database Schema", url: "https://dbdiagram.io/d/61dcf12ef8370f0a2ef03a12"}
+      - {label: "Project Plan", url: "https://docs.google.com/presentation/d/1KTCQQ12wHDPuvKA5Z1_7eUEk4uITLTbMFg5zFBBRAB0/edit"}
+      - {label: "Feature Specifications", url: "https://docs.google.com/spreadsheets/d/1LgwhSyAdcAYLfd9abELb0E2zR1IB_V4Pqgb01EnM-FE/edit"}
+      - {label: "Site Map (PDF)", url: /assets/files/work-notes/teameet-architecture.pdf}
+      - {label: "Wireframe · Home", url: /assets/files/work-notes/teameet-home.png}
+      - {label: "Wireframe · Meetings", url: /assets/files/work-notes/teameet-meetings.png}
+      - {label: "Wireframe · Profile", url: /assets/files/work-notes/teameet-profile.png}
+      - {label: "Test Coverage", url: /assets/files/work-notes/teameet-coverage.png}
+      - {label: "Backend Contributions", url: /assets/files/work-notes/teameet-contributions.png}
+
+  - id: training-recommendation
+    title: Teacher Professional Development Recommender
+    period: "2021.01–12"
+    kind: Development
+    description: A web prototype that collects course information and recommends similar courses
+    role: "Data collection and preprocessing · Recommendation model · Django web development"
+    content: |
+      In the Machine Learning and Django study groups, I built a course recommendation model and integrated it into a web prototype.
+
+      - Cleaned scraped course data with pandas, processed strings, tokenized text, and removed stop words.
+      - Used TF-IDF vectors and cosine similarity to rank courses by relevance to a search query.
+      - Compared basic and TF-IDF search results and practiced integrating Elasticsearch with Django.
+      - Discussed ways to improve recommendations using course types, credits, and ratings, as well as a knowledge graph linking related keywords.
+    links:
+      - {label: GitHub, url: "https://github.com/Ridealist/Site4Training"}
+      - {label: "Recommendation Model", url: "https://colab.research.google.com/drive/1BDr3vW0VKV-WxCCu-Px_xGsNTjXlM3jc"}
+    materials:
+      - {label: "Search Comparison", url: "https://colab.research.google.com/drive/12ta2vBp-Avv86Fw7pIUawl9Gl8nuFsvG"}
+      - {label: "Web Scraping", url: "https://github.com/Ridealist/webscrapping"}
+      - {label: "Elasticsearch Exercise", url: "https://github.com/Ridealist/TED_search"}
+      - {label: "Recommendation Results", url: /assets/files/work-notes/training-recommendations.png}
+      - {label: "Search Results Comparison 1", url: /assets/files/work-notes/training-search-1.png}
+      - {label: "Search Results Comparison 2", url: /assets/files/work-notes/training-search-2.png}
+
+  - id: hearo
+    title: HearO
+    period: "2020.01–11"
+    kind: Product Planning
+    description: An app project to help firefighters manage and prevent PTSD
+    role: "Business planning · Grant applications · Outreach · Intellectual property management"
+    content: |
+      Our team, Somyeong, began developing the app with a KRW 10 million implementation grant from Samsung Tomorrow Solutions.
+
+      - Applied for additional funding and participated in a program supporting young people developing IT prototypes.
+      - Created social media graphics introducing trauma and CISD.
+      - Documented discussions about the app’s intellectual property and prepared a technical summary of the business model.
+      - Our team signed a memorandum of understanding with Sobang Bangjae Sinmunsa.
+    materials:
+      - {label: "Samsung Tomorrow Solutions final report (PDF)", url: /assets/files/work-notes/hearo-sts-report.pdf}
+      - {label: "Samsung Tomorrow Solutions certificate of participation (PDF)", url: /assets/files/work-notes/hearo-sts-certificate.pdf}
+      - {label: "100up grant application (PDF)", url: /assets/files/work-notes/hearo-100up-proposal.pdf}
+      - {label: "Seed Project proposal (PDF)", url: /assets/files/work-notes/hearo-seed-proposal.pdf}
+      - {label: "Seed Project final report (PDF)", url: /assets/files/work-notes/hearo-seed-report.pdf}
+      - {label: "MOU with Sobang Bangjae Sinmunsa (PDF)", url: /assets/files/work-notes/hearo-mou.pdf}
+      - {label: "Intellectual property discussions (PDF)", url: /assets/files/work-notes/hearo-ip.pdf}
+      - {label: "Technical summary of the business model (PDF)", url: /assets/files/work-notes/hearo-bm.pdf}
+      - {label: "Development plan · January–May", url: /assets/files/work-notes/hearo-plan-1.png}
+      - {label: "Development plan · June–October", url: /assets/files/work-notes/hearo-plan-2.png}
+
+studies:
+  - id: study-transformers
+    title: Natural Language Processing with Transformers
+    period: "2023.08–10"
+    kind: Participant
+    description: Understanding, training, and integrating transformers into applications
+    role: "Transformer · GPT · BERT · NLP"
+    content: |
+      My goal was to understand the transformer architecture well enough to implement and train models myself and integrate them into applications.
+    links:
+      - {label: "Study Notes", url: "/work-notes/#llm"}
+
+  - id: study-dl4coders
+    title: Deep Learning by Doing
+    period: "2023.04–06"
+    kind: Leader
+    description: A study group focused on building practical applications with PyTorch
+    role: "Group leadership · Computer vision · Tabular data · Recommender systems · NLP"
+    content: |
+      I studied deep learning fundamentals through hands-on work in computer vision, tabular data, recommender systems, and natural language processing.
+    links:
+      - {label: "Study Notes", url: "/work-notes/#dl4coders"}
+      - {label: "Study Log", url: "https://app.notion.com/p/4dc866d590f7407f9f0beb933d06485d"}
+
+  - id: study-kaggle
+    title: Practical Data Analysis with Kaggle
+    period: "2023.04–06"
+    kind: Participant
+    description: A study group on interpreting data and designing and optimizing models
+    role: "EDA · Visualization · Data engineering · Modeling"
+    content: |
+      My interest in adaptive learning led me to join this group to learn how to interpret data. I studied exploratory data analysis, visualization, data engineering, model design, and optimization.
+    links:
+      - {label: "Study Log", url: "https://app.notion.com/p/a9be1cd1e745440b84aed49e1f315192"}
+
+  - id: study-search
+    title: Deep Learning for Search
+    period: "2023.02–04"
+    kind: Participant
+    description: Deep learning and search engines at MODULABS’ Pulip School
+    role: "Deep learning theory and implementation · Search applications"
+    content: |
+      ChatGPT prompted me to study deep learning in depth. We explored the field, implemented simple models, and studied how to apply deep learning to search engines.
+    links:
+      - {label: "Study Log", url: "https://app.notion.com/p/Deep-Learning-for-Search-03442bc6a8d9413da03b794a18e25727"}
+
+  - id: study-cs
+    title: Computer Science Foundation
+    period: "2022.09–11"
+    kind: Participant
+    description: A study group on the computer science foundations of software development
+    role: "Design patterns · Networks · Operating systems · Databases · Data structures"
+    content: |
+      I wanted to become a better developer by understanding the fundamentals of computer science. I studied design patterns, networks, operating systems, databases, and data structures.
+    links:
+      - {label: GitHub, url: "https://github.com/zzolab/Computer_Science_Study"}
+
+  - id: study-algorithms
+    title: Algorithms Study Group
+    period: "2022.08–2023.04"
+    kind: Participant
+    description: Practice in algorithm design and implementation
+    role: "Problem solving · Coding tests"
+    content: |
+      I solved problems and documented my solutions to improve my ability to design and implement algorithms.
+    links:
+      - {label: CodingTest, url: "https://github.com/Ridealist/CodingTest"}
+      - {label: Today I Solved, url: "https://github.com/Ridealist/Today-I-solved"}
+
+  - id: study-cicd
+    title: CI/CD Study Group
+    period: "2022.07–08"
+    kind: Participant
+    description: Deployment pipeline automation and DevOps
+    role: "IaC presentation · S3 · Lambda · ECS"
+    content: |
+      Studying deployment automation helped me understand the broader DevOps workflow. For my presentation on infrastructure as code (IaC), I created a hands-on exercise that used S3, Lambda, and ECS to extract thumbnails from videos.
+    links:
+      - {label: "Group repository", url: "https://github.com/Ridealist/All_about_CICD"}
+      - {label: "IaC exercise", url: "https://github.com/Ridealist/pulumi_s3_lambda"}
+
+  - id: study-django
+    title: Django Study Group
+    period: "2021.08–12"
+    kind: Participant
+    description: Python web development for a teacher professional development recommender
+    role: "Django · Web scraping · Elasticsearch"
+    content: |
+      I implemented textbook examples and studied web scraping and Elasticsearch to build a web prototype that recommends professional development courses for teachers.
+    links:
+      - {label: "Textbook exercises", url: "https://github.com/Ridealist/python_webprogramming"}
+      - {label: "Related Project", url: "/work-notes/#training-recommendation"}
+
+  - id: study-machine-learning
+    title: Machine Learning Study Group
+    period: "2021.01–08"
+    kind: Participant
+    description: Experiments with course recommendations and search engines for teacher professional development
+    role: "pandas · TF-IDF · Cosine similarity"
+    content: |
+      I preprocessed the course data we collected and built a recommendation model using TF-IDF and cosine similarity. We compared search results and discussed ways to improve the recommendations.
+    links:
+      - {label: "Study Log", url: "https://drive.google.com/drive/folders/1jpUCvUkfgVGnfhVHJxtfvPDLYxqQ1W2i"}
+      - {label: "Related Project", url: "/work-notes/#training-recommendation"}
+
+  - id: study-data-analysis
+    title: Data Analysis Research Group
+    period: "2020.09–12"
+    kind: Participant
+    description: Data analysis study and a final project
+    role: "Data analysis · Hands-on project"
+    content: |
+      I participated in the data analysis research group and organized the code for my final project in a repository.
+    links:
+      - {label: "Final project", url: "https://github.com/Ridealist/child_care"}
+    materials:
+      - {label: "Recruitment notice", url: /assets/files/work-notes/data-study-intro.jpg}
+      - {label: "Certificate of completion", url: /assets/files/work-notes/data-study-certificate.jpg}
