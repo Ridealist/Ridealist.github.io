@@ -94,8 +94,12 @@
     if (!chips) return;
     var expanded = false;
     var applyFilter = function () {
-      var current = decodeURIComponent(location.hash.slice(1));
-      if (!chips.querySelector('[data-category="' + current + '"]')) current = "";
+      var current;
+      try { current = decodeURIComponent(location.hash.slice(1)); } catch (_) { current = ""; }
+      var known = Array.from(chips.querySelectorAll("[data-category]")).some(function (chip) {
+        return chip.getAttribute("data-category") === current;
+      });
+      if (!known) current = "";
       chips.querySelectorAll("[data-category]").forEach(function (chip) {
         var active = chip.getAttribute("data-category") === current;
         chip.classList.toggle("is-active", active);
@@ -123,10 +127,11 @@
     });
     chips.querySelector('[data-category=""]').addEventListener("click", function (event) {
       event.preventDefault();
-      history.pushState(null, "", location.pathname);
-      applyFilter();
+      history.pushState(null, "", this.getAttribute("href"));
+      window.dispatchEvent(new Event("hashchange"));
     });
     window.addEventListener("hashchange", applyFilter);
+    window.addEventListener("popstate", applyFilter);
     applyFilter();
   };
   setupFilter(document.querySelector("[data-blog-categories]"), "[data-blog-year]", 10, document.querySelector("[data-show-more]"));
