@@ -1,7 +1,7 @@
 ---
 published: true
 layout: posts
-title: '[우테코] 프리코스1_온보딩 미션 진행 과정 기록'
+title: '[Woowa Tech Course] Precourse 1: Onboarding Mission Log'
 categories: 
   - woowacourse
 ---

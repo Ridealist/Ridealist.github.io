@@ -1,7 +1,7 @@
 ---
 published: true
 layout: posts
-title: '[객체지향의 사실과 오해] Ch3. 타입과 추상화'
+title: '[The Essence and Misconceptions of Object-Oriented Programming] Ch. 3. Types and Abstraction'
 categories: 
   - oop
 toc: true

@@ -1,7 +1,7 @@
 ---
 published: true
 layout: posts
-title: '[쇼핑데이터 ML] 강의 소개'
+title: '[Machine Learning with Shopping Data] Course Introduction'
 categories: 
   - datascience
 ---

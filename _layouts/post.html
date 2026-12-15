@@ -3,10 +3,11 @@ layout: default
 ---
 <article class="post">
   <header class="post-header">
+    <p><a href="{{ '/work-notes/' | relative_url }}#notes">Back to Study Notes</a></p>
     <h1 class="post-title">{{ page.title }}</h1>
     <p class="post-meta">
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
-      {%- for category in page.categories %} · <a class="post-category" href="{{ '/blog/' | relative_url }}#{{ category }}">{{ site.data.categories[category] | default: category | upcase }}</a>{% endfor %}
+      {%- for category in page.categories %} · <a class="post-category" href="{{ '/work-notes/' | relative_url }}#{{ category }}">{{ site.data.categories[category] | default: category | upcase }}</a>{% endfor %}
     </p>
   </header>
 

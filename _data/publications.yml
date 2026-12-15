@@ -131,7 +131,8 @@ conferences:
       - label: "Springer"
         url: "https://doi.org/10.1186/s40561-024-00335-4"
 
-  - title: "Can ChatGPT Be a Debate Partner? Developing ChatGPT-Based Application “DEBO” for Debate Education, Findings and Limitations"
+  - id: "debo"
+    title: "Can ChatGPT Be a Debate Partner? Developing ChatGPT-Based Application “DEBO” for Debate Education, Findings and Limitations"
     authors: "Unggi Lee, Yeil Jeong, **Junbo Koh**, Gyuri Byun, Yunseo Lee, Youngsun Hwang, Hyeoncheol Kim, and Cheolil Lim"
     tags: [edutech]
     venue: "Educational Technology & Society, 27(2), 321–346 (2024)"
@@ -255,7 +256,8 @@ demos:
       - label: "Poster"
         url: "/assets/files/agent-for-agency-lak26-poster.pdf"
 
-  - title: "Generative Agent for Teacher Training: Designing Educational Problem-Solving Simulations with Large Language Model-Based Agents for Pre-Service Teachers"
+  - id: "gen-agent-teacher"
+    title: "Generative Agent for Teacher Training: Designing Educational Problem-Solving Simulations with Large Language Model-Based Agents for Pre-Service Teachers"
     authors: "Unggi Lee, Sanghyeok Lee, **Junbo Koh**, Yeil Jeong, Haewon Jung, Gyuri Byun, Yunseo Lee, Jewoong Moon, Jieun Lim, and Hyeoncheol Kim"
     tags: [aied]
     venue: "NeurIPS 2023 Workshop on Generative AI for Education (GAIED)"

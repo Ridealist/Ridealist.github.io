@@ -1,7 +1,7 @@
 ---
 published: true
 layout: posts
-title: '[우테코] 최종 코딩테스트 대비 정리 자료'
+title: '[Woowa Tech Course] Final Coding Test Prep Notes'
 categories: 
   - woowacourse
 toc: true

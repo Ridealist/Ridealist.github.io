@@ -67,6 +67,10 @@
   flex: 0 0 4.5em;
   color: $grey-color;
   font-variant-numeric: tabular-nums;
+
+  @include media-query($on-mobile) {
+    flex-basis: auto;
+  }
 }
 
 a.blog-post-category {

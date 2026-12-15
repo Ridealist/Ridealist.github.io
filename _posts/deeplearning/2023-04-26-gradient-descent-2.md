@@ -1,7 +1,7 @@
 ---
 published: true
 layout: posts
-title: 배치 경사하강법(BGD), 확률적 경사하강법(SGD), 미니배치 경사하강법(MBGD)
+title: 'Batch Gradient Descent (BGD), Stochastic Gradient Descent (SGD), and Mini-Batch Gradient Descent (MBGD)'
 categories: 
   - deeplearning
 ---

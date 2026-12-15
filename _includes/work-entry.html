@@ -1,0 +1,26 @@
+<details class="work-entry" id="{{ include.entry.id }}">
+  <summary>
+    <span class="work-period">{{ include.entry.period }}</span>
+    <span class="work-entry-heading">
+      <strong>{{ include.entry.title }}</strong>
+      <span class="work-description">{{ include.entry.description }}</span>
+      <span class="work-role">{{ include.entry.role }}</span>
+    </span>
+    <span class="work-kind">{{ include.entry.kind }}</span>
+    <span class="work-expand" aria-hidden="true">+</span>
+  </summary>
+  <div class="work-entry-body">
+    {{ include.entry.content | markdownify }}
+    {% include publication-links.html links=include.entry.links %}
+    {% if include.entry.materials.size > 0 %}
+    <details class="work-materials">
+      <summary>Supporting Materials <span>{{ include.entry.materials.size }}</span></summary>
+      <ul>
+        {% for material in include.entry.materials %}
+        <li><a href="{{ material.url | relative_url }}" target="_blank" rel="noopener">{{ material.label }}</a></li>
+        {% endfor %}
+      </ul>
+    </details>
+    {% endif %}
+  </div>
+</details>

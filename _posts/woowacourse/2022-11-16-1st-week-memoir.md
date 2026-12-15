@@ -1,7 +1,7 @@
 ---
 published: true
 layout: posts
-title: '[우테코] 1주차 과제 피드백 정리'
+title: '[Woowa Tech Course] Week 1 Assignment Feedback'
 categories: 
   - woowacourse
 toc: true

@@ -1,7 +1,7 @@
 ---
 published: true
 layout: posts
-title: '[우테코] 숫자 야구 with 자바 기초_강의 내용 정리'
+title: '[Woowa Tech Course] Lecture Notes on Number Baseball and Java Basics'
 categories: 
   - woowacourse
 toc : false

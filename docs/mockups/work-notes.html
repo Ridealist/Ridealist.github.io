@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study &amp; Notes — Layout Comparison</title>
+</head>
+<body>
+<div id="work-notes-options" aria-label="Study & Notes layout options">
+  <nav class="wn-variant-picker" aria-label="Choose a layout">
+    <strong>Layout Comparison</strong>
+    <button type="button" data-variant-target="wn-summary" aria-controls="wn-summary" aria-pressed="true">Overview</button>
+    <button type="button" data-variant-target="wn-explorer" aria-controls="wn-explorer" aria-pressed="false">Explorer</button>
+    <button type="button" data-variant-target="wn-timeline" aria-controls="wn-timeline" aria-pressed="false">Timeline</button>
+  </nav>
+  <section id="wn-summary" data-variant="Overview" aria-label="Overview mockup">
+    <div class="wn-page" aria-label="Overview layout">
+      <header class="wn-header"><span class="wn-name">Junbo Koh</span><nav aria-label="Main navigation"><span>Home</span><span>Current Projects</span><span>Publications</span><span class="wn-active">Study & Notes</span><span>CV</span></nav></header>
+      <main class="wn-main">
+        <div class="wn-intro"><h1>Study & Notes</h1><p>Notes on what I’ve built, researched, and learned.</p></div>
+        <div class="wn-section-title"><h2>Projects &amp; Research</h2><span>Activity history</span></div>
+        <div class="wn-grid">
+          <article class="wn-project"><span class="wn-meta">2023 · Research &amp; Development</span><h3>DEBO</h3><p>A ChatGPT chatbot for practicing debate in English</p><p class="wn-role">Prompt design · Voice interface · Data collection</p><details><summary>Details</summary><p>I translated debate strategies into prompts, connected speech recognition and synthesis for voice conversations, and collected data in DynamoDB.</p></details></article>
+          <article class="wn-project"><span class="wn-meta">2022 · Project Management &amp; Development</span><h3>Teameet</h3><p>A platform for teachers to meet in person</p><p class="wn-role">Product planning · Django API · Authentication · Testing</p><details><summary>Details</summary><p>I planned the site structure and features and implemented the backend API, social login, and notifications. My résumé lists test coverage of at least 90%.</p></details></article>
+        </div>
+        <details class="wn-more"><summary>More projects</summary><div class="wn-extra"><p>PicMuvie · Document generation for illustrated music videos</p><p>HearO · Planning an app to help firefighters manage and prevent PTSD</p><p>Generative Agents in Roblox (GEAR UP) · Research on pre-service teacher training</p></div></details>
+        <section class="wn-study"><h2>Study Groups</h2><p>I led a deep learning study group and participated in study groups on CI/CD, algorithms, and computer science.</p></section>
+        <section class="wn-notes"><div class="wn-section-title"><h2>Study Notes</h2><span>53 posts</span></div><p class="wn-subtitle">LLM · HCI · Deep Learning · Software Development · Instructional Design</p>
+          <details class="wn-note"><summary><time>2024.03.18</time><span>Problem Analysis</span><span class="wn-tag">ISD</span></summary><p>Notes on problem analysis in instructional design. The live page links to the full post.</p></details>
+          <details class="wn-note"><summary><time>2023.08.09</time><span>[HCI] Task Analysis</span><span class="wn-tag">HCI</span></summary><p>Notes on task analysis from an HCI course. The live page links to the full post.</p></details>
+          <details class="wn-note"><summary><time>2023.06.05</time><span>[DL4C] NLP Deep Dive</span><span class="wn-tag">fastai</span></summary><p>Notes on natural language processing. The live page links to the full post.</p></details>
+          <details class="wn-more"><summary>Browse study notes by topic</summary><div class="wn-extra"><p>LLM · HCI · fastai · Deep Learning · Data Science</p><p>OOP · Design Pattern · Woowa Tech Course · ISD</p></div></details>
+        </section>
+      </main>
+      <footer class="wn-footer">Email · Google Scholar · GitHub · LinkedIn</footer>
+    </div>
+    <p class="wn-caption">This layout presents projects and posts together to give first-time visitors an overview.</p>
+  </section>
+  <section id="wn-explorer" data-variant="Explorer" aria-label="Explorer mockup" hidden>
+    <div class="wn-page" aria-label="Explorer layout">
+      <header class="wn-header"><span class="wn-name">Junbo Koh</span><nav aria-label="Main navigation"><span>Home</span><span>Current Projects</span><span>Publications</span><span class="wn-active">Study & Notes</span><span>CV</span></nav></header>
+      <main class="wn-main">
+        <div class="wn-intro"><h1>Study & Notes</h1><p>Notes on what I’ve built, researched, and learned.</p></div>
+        <div class="wn-tabs" role="tablist" aria-label="Study and notes sections">
+          <button type="button" role="tab" id="wn-tab-projects" aria-controls="wn-panel-projects" aria-selected="true">Projects &amp; Research</button>
+          <button type="button" role="tab" id="wn-tab-studies" aria-controls="wn-panel-studies" aria-selected="false">Study Groups</button>
+          <button type="button" role="tab" id="wn-tab-notes" aria-controls="wn-panel-notes" aria-selected="false">Study Notes <span>53</span></button>
+        </div>
+        <div id="wn-panel-projects" role="tabpanel" aria-labelledby="wn-tab-projects">
+          <p class="wn-panel-caption">From AI research in education to product planning and development</p>
+          <details class="wn-entry" open><summary><span class="wn-entry-date">2023</span><span><strong>DEBO</strong><small>Research on a ChatGPT chatbot for practicing debate in English</small></span><span class="wn-tag">Research &amp; Development</span></summary><div class="wn-entry-body"><p>I translated debate strategies into prompts and handled voice interaction and data collection.</p><p class="wn-role">LangChain · STT / TTS · DynamoDB</p></div></details>
+          <details class="wn-entry"><summary><span class="wn-entry-date">2023</span><span><strong>Generative Agents in Roblox (GEAR UP)</strong><small>Simulation research for pre-service teacher training</small></span><span class="wn-tag">Research &amp; Development</span></summary><div class="wn-entry-body"><p>I contributed to persona-based prompts, a control group chatbot, database design, and inference optimization.</p></div></details>
+          <details class="wn-entry"><summary><span class="wn-entry-date">2023</span><span><strong>PicMuvie</strong><small>A web app that generates templates for illustrated music videos</small></span><span class="wn-tag">Development</span></summary><div class="wn-entry-body"><p>I built the document generation API for PicMuvie.</p></div></details>
+          <details class="wn-entry"><summary><span class="wn-entry-date">2022</span><span><strong>Teameet</strong><small>A platform for teachers to meet in person</small></span><span class="wn-tag">Project Management &amp; Development</span></summary><div class="wn-entry-body"><p>I worked on planning, the Django REST API, authentication, notifications, and testing.</p></div></details>
+          <details class="wn-entry"><summary><span class="wn-entry-date">2020</span><span><strong>HearO</strong><small>An app project to help firefighters manage and prevent PTSD</small></span><span class="wn-tag">Product Planning</span></summary><div class="wn-entry-body"><p>I helped with grant applications, outreach materials, and intellectual property management.</p></div></details>
+        </div>
+        <div id="wn-panel-studies" role="tabpanel" aria-labelledby="wn-tab-studies" hidden>
+          <p class="wn-panel-caption">Browse individual study notes and group activities separately.</p>
+          <article class="wn-study-entry"><span class="wn-meta">2023.04–06 · Leader</span><h3>Deep Learning by Doing</h3><p>Studying computer vision, recommender systems, and NLP with PyTorch</p></article>
+          <article class="wn-study-entry"><span class="wn-meta">2022.07–08 · Participant</span><h3>CI/CD Study Group</h3><p>Deployment automation and IaC · Video thumbnail extraction exercise</p></article>
+        </div>
+        <div id="wn-panel-notes" role="tabpanel" aria-labelledby="wn-tab-notes" hidden>
+          <div class="wn-filters" aria-label="Study note topics"><button type="button" data-topic="all" aria-pressed="true">All</button><button type="button" data-topic="LLM" aria-pressed="false">LLM</button><button type="button" data-topic="HCI" aria-pressed="false">HCI</button><button type="button" data-topic="fastai" aria-pressed="false">fastai</button><button type="button" data-topic="ISD" aria-pressed="false">ISD</button></div>
+          <p class="wn-panel-caption" id="wn-filter-status" aria-live="polite">This mockup shows five study notes.</p>
+          <div class="wn-flat-note" data-note-topic="ISD"><time>2024.03.18</time><h3>Problem Analysis</h3><span class="wn-tag">ISD</span></div>
+          <div class="wn-flat-note" data-note-topic="LLM"><time>2023.07.16</time><h3>[GenAI] Introduction to LLMs and the Transformer</h3><span class="wn-tag">LLM</span></div>
+          <div class="wn-flat-note" data-note-topic="HCI"><time>2023.08.09</time><h3>[HCI] Task Analysis</h3><span class="wn-tag">HCI</span></div>
+          <div class="wn-flat-note" data-note-topic="HCI"><time>2023.08.08</time><h3>[HCI] Mental Models and Representations</h3><span class="wn-tag">HCI</span></div>
+          <div class="wn-flat-note" data-note-topic="fastai"><time>2023.06.05</time><h3>[DL4C] NLP Deep Dive</h3><span class="wn-tag">fastai</span></div>
+        </div>
+      </main>
+      <footer class="wn-footer">Email · Google Scholar · GitHub · LinkedIn</footer>
+    </div>
+    <p class="wn-caption">Focus on one type of material at a time. Try the tabs and topic filters to compare views.</p>
+  </section>
+  <section id="wn-timeline" data-variant="Timeline" aria-label="Timeline mockup" hidden>
+    <div class="wn-page" aria-label="Timeline layout">
+      <header class="wn-header"><span class="wn-name">Junbo Koh</span><nav aria-label="Main navigation"><span>Home</span><span>Current Projects</span><span>Publications</span><span class="wn-active">Study & Notes</span><span>CV</span></nav></header>
+      <main class="wn-main">
+        <div class="wn-intro"><h1>Study & Notes</h1><p>Notes on what I’ve built, researched, and learned.</p></div>
+        <div class="wn-timeline">
+          <section class="wn-year"><h2>2024</h2><div class="wn-year-content"><span class="wn-meta">Instructional Design</span><h3>Perspectives on Analyzing Educational Problems</h3><p class="wn-timeline-note"><span class="wn-tag">Study notes</span> Problem Analysis</p></div></section>
+          <section class="wn-year"><h2>2023</h2><div class="wn-year-content"><span class="wn-meta">AI in education · Research · Product development</span><h3>Bringing Language Models into Learning Experiences</h3><p>DEBO · Research on generative agents in Roblox (GEAR UP)</p><p>PicMuvie</p><details open><summary>What I studied</summary><div class="wn-year-notes"><p><span class="wn-tag">Study notes</span> LLM · HCI · fastai · Data Science</p><p><span class="wn-tag">Study groups</span> Leading a deep learning study group</p></div></details></div></section>
+          <section class="wn-year"><h2>2022</h2><div class="wn-year-content"><span class="wn-meta">Website planning · Backend development</span><h3>Building Services for Teachers</h3><p>Teameet · From planning to API development, authentication, and testing</p><details><summary>What I studied</summary><div class="wn-year-notes"><p><span class="wn-tag">Study notes</span> Object-oriented programming · Java · Woowa Tech Course reflections</p><p><span class="wn-tag">Study groups</span> CI/CD · Computer Science Foundation · Algorithms</p></div></details></div></section>
+          <section class="wn-year"><h2>2020–21</h2><div class="wn-year-content"><span class="wn-meta">Planning · Data analysis · Web development</span><h3>From Identifying a Problem to Building a Prototype</h3><p>HearO app planning · Developing a course recommendation model and web app for teachers</p></div></section>
+        </div>
+      </main>
+      <footer class="wn-footer">Email · Google Scholar · GitHub · LinkedIn</footer>
+    </div>
+    <p class="wn-caption">Grouping projects and studies by year shows how my interests evolved.</p>
+  </section>
+</div>
+<style>
+html { color-scheme: light dark; }
+body { margin: 0; padding: 20px; background: light-dark(#f2f3f5,#101215); }
+#work-notes-options { max-width: 1024px; margin: 0 auto; }
+#work-notes-options .wn-variant-picker { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 0 0 20px; font: 15px/1.5 'Apple SD Gothic Neo',sans-serif; color: light-dark(#111,#ededed); }
+#work-notes-options .wn-variant-picker strong { margin-right: 10px; }
+#work-notes-options .wn-variant-picker button { min-height: 44px; padding: 8px 16px; font: inherit; border: 1px solid light-dark(#ccc,#535963); border-radius: 6px; background: light-dark(#fff,#22262c); color: inherit; cursor: pointer; }
+#work-notes-options .wn-variant-picker button[aria-pressed="true"] { background: light-dark(#111,#ededed); color: light-dark(#fff,#111); }
+#work-notes-options [hidden] { display: none !important; }
+#work-notes-options .wn-page { --wn-bg: light-dark(#fdfdfd,#17191c); --wn-text: light-dark(#111111,#ededed); --wn-muted: light-dark(#666666,#b1b7bf); --wn-line: light-dark(#e8e8e8,#373b42); --wn-blue: light-dark(#246ac0,#8dbaff); --wn-soft: light-dark(#f6f7f8,#22262c); --wn-accent: light-dark(#e8890c,#f1aa4a); background: var(--wn-bg); color: var(--wn-text); font-family: Inter, 'Apple SD Gothic Neo', 'Noto Sans KR', Arial, sans-serif; font-size: 15px; line-height: 1.7; min-height: 940px; display: flex; flex-direction: column; --wn-space: 24px; }
+#work-notes-options .wn-page * { box-sizing: border-box; }
+#work-notes-options .wn-header { padding: 20px 28px 18px; border-bottom: 1px solid var(--wn-line); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; }
+#work-notes-options .wn-name { font-weight: 600; font-size: 23px; letter-spacing: -.6px; }
+#work-notes-options .wn-name > span { font-size: 17px; font-weight: 400; }
+#work-notes-options .wn-header nav { display: flex; flex-wrap: wrap; gap: 9px 17px; font-size: 14px; }
+#work-notes-options .wn-active { text-decoration: wavy underline var(--wn-accent); text-underline-offset: 6px; }
+#work-notes-options .wn-main { width: 100%; max-width: 806px; padding: 32px 28px; margin: 0 auto; flex: 1; min-width: 0; }
+#work-notes-options .wn-intro { margin-bottom: 30px; }
+#work-notes-options .wn-page h1 { margin: 4px 0 6px; font-size: 32px; line-height: 1.25; letter-spacing: -.7px; font-weight: 600; }
+#work-notes-options .wn-page h2 { margin: 0; font-size: 20px; line-height: 1.5; font-weight: 600; }
+#work-notes-options .wn-page h3 { margin: 4px 0; font-size: 18px; line-height: 1.5; font-weight: 600; }
+#work-notes-options .wn-page p { margin: 4px 0; overflow-wrap: anywhere; }
+#work-notes-options .wn-intro p, #work-notes-options .wn-subtitle { color: var(--wn-muted); }
+#work-notes-options .wn-section-title { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 13px; }
+#work-notes-options .wn-section-title > span, #work-notes-options .wn-meta, #work-notes-options .wn-role { font-size: 13px; color: var(--wn-muted); }
+#work-notes-options .wn-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+#work-notes-options .wn-project { border: 1px solid var(--wn-line); border-radius: 5px; padding: var(--wn-space); }
+#work-notes-options .wn-page summary { cursor: pointer; }
+#work-notes-options .wn-project details { margin-top: 15px; }
+#work-notes-options .wn-project summary, #work-notes-options .wn-more summary { color: var(--wn-blue); font-size: 14px; }
+#work-notes-options details > p, #work-notes-options .wn-extra { padding-top: 10px; font-size: 14px; }
+#work-notes-options .wn-more { margin: 14px 0 0; }
+#work-notes-options .wn-notes, #work-notes-options .wn-study { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--wn-line); }
+#work-notes-options .wn-notes .wn-section-title { margin-bottom: 3px; }
+#work-notes-options .wn-subtitle { font-size: 14px; padding-bottom: 10px; }
+#work-notes-options .wn-note { border-bottom: 1px solid var(--wn-line); padding: 12px 0; }
+#work-notes-options .wn-note summary { display: grid; grid-template-columns: 94px minmax(0,1fr) auto; gap: 10px; align-items: baseline; }
+#work-notes-options .wn-note time, #work-notes-options .wn-flat-note time { font-size: 13px; color: var(--wn-muted); }
+#work-notes-options .wn-tag { color: var(--wn-muted); font-size: 12px; background: var(--wn-soft); padding: 2px 7px; border-radius: 3px; white-space: nowrap; }
+#work-notes-options .wn-study h2 { font-size: 17px; }
+#work-notes-options .wn-study p { font-size: 14px; color: var(--wn-muted); }
+#work-notes-options .wn-footer { border-top: 1px solid var(--wn-line); padding: 17px 28px; color: var(--wn-muted); font-size: 12px; text-align: center; }
+#work-notes-options .wn-caption { color: light-dark(#575d66,#b8bec6); margin: 12px 0 6px; font: 14px/1.6 'Apple SD Gothic Neo',sans-serif; }
+#work-notes-options .wn-tabs { display: flex; flex-wrap: wrap; gap: 5px 22px; border-bottom: 1px solid var(--wn-line); }
+#work-notes-options .wn-tabs button { background: transparent; color: var(--wn-muted); border: 0; border-bottom: 2px solid transparent; padding: 10px 0; font: inherit; cursor: pointer; }
+#work-notes-options .wn-tabs button[aria-selected="true"] { color: var(--wn-text); border-bottom-color: var(--wn-accent); font-weight: 600; }
+#work-notes-options .wn-tabs button > span { font-size: 12px; margin-left: 4px; }
+#work-notes-options .wn-panel-caption { color: var(--wn-muted); font-size: 14px; padding: 18px 0 8px; }
+#work-notes-options .wn-entry { padding: var(--wn-space) 0; border-bottom: 1px solid var(--wn-line); }
+#work-notes-options .wn-entry summary { display: grid; grid-template-columns: 52px minmax(0,1fr) auto; align-items: baseline; gap: 16px; }
+#work-notes-options .wn-entry-date { color: var(--wn-muted); font-size: 13px; }
+#work-notes-options .wn-entry strong { font-size: 18px; font-weight: 600; }
+#work-notes-options .wn-entry small { display: block; font-size: 14px; color: var(--wn-muted); margin-top: 4px; }
+#work-notes-options .wn-entry-body { margin: 12px 0 0 68px; }
+#work-notes-options .wn-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+#work-notes-options .wn-filters button { font: inherit; font-size: 14px; padding: 5px 13px; border: 1px solid var(--wn-line); border-radius: 16px; background: transparent; color: var(--wn-muted); cursor: pointer; }
+#work-notes-options .wn-filters button[aria-pressed="true"] { background: var(--wn-text); color: var(--wn-bg); border-color: var(--wn-text); }
+#work-notes-options .wn-flat-note { padding: 20px 0; border-bottom: 1px solid var(--wn-line); }
+#work-notes-options .wn-flat-note h3 { font-size: 17px; }
+#work-notes-options .wn-study-entry { padding: 24px 0; border-bottom: 1px solid var(--wn-line); }
+#work-notes-options .wn-year { display: grid; grid-template-columns: 96px minmax(0,1fr); gap: 20px; }
+#work-notes-options .wn-year > h2 { padding-top: 15px; font-size: 21px; color: var(--wn-muted); }
+#work-notes-options .wn-year-content { border-left: 1px solid var(--wn-line); padding: 16px 0 26px 26px; }
+#work-notes-options .wn-year-content h3 { margin: 3px 0 10px; }
+#work-notes-options .wn-year-content details { margin-top: 12px; }
+#work-notes-options .wn-year-content summary { color: var(--wn-blue); font-size: 14px; }
+#work-notes-options .wn-year-notes { padding-top: 8px; font-size: 14px; }
+#work-notes-options .wn-timeline-note { margin-top: 14px; }
+@media (max-width: 620px) {
+  #work-notes-options .wn-page { min-height: 1240px; }
+  #work-notes-options .wn-header { padding: 18px; }
+  #work-notes-options .wn-header nav { gap: 8px 13px; font-size: 13px; }
+  #work-notes-options .wn-main { padding: 28px 18px; }
+  #work-notes-options .wn-grid { grid-template-columns: 1fr; gap: 12px; }
+  #work-notes-options .wn-page h1 { font-size: 29px; }
+  #work-notes-options .wn-note summary { grid-template-columns: minmax(0,1fr) auto; gap: 3px 8px; }
+  #work-notes-options .wn-note time { grid-column: 1 / -1; }
+  #work-notes-options .wn-entry summary { grid-template-columns: 42px minmax(0,1fr); gap: 10px; }
+  #work-notes-options .wn-entry summary > .wn-tag { grid-column: 2; justify-self: start; }
+  #work-notes-options .wn-entry-body { margin-left: 52px; }
+  #work-notes-options .wn-year { grid-template-columns: 1fr; gap: 0; }
+  #work-notes-options .wn-year-content { margin-left: 4px; padding: 8px 0 24px 18px; }
+  #work-notes-options .wn-year > h2 { padding-bottom: 8px; }
+}
+@media (pointer: coarse) {
+  #work-notes-options .wn-page button, #work-notes-options .wn-page summary { min-height: 44px; }
+}
+</style>
+<script>
+(() => {
+  const root = document.getElementById('work-notes-options');
+  const variantButtons = [...root.querySelectorAll('[data-variant-target]')];
+  const tabs = [...root.querySelectorAll('[role="tab"]')];
+  const filters = [...root.querySelectorAll('[data-topic]')];
+  const notes = [...root.querySelectorAll('[data-note-topic]')];
+  const state = { variant: 'wn-summary', tab: 'wn-tab-projects', topic: 'all' };
+  function render() {
+    variantButtons.forEach(button => {
+      const selected = button.dataset.variantTarget === state.variant;
+      button.setAttribute('aria-pressed', String(selected));
+      root.querySelector('#' + button.dataset.variantTarget).hidden = !selected;
+    });
+    tabs.forEach(tab => {
+      const selected = tab.id === state.tab;
+      tab.setAttribute('aria-selected', String(selected));
+      root.querySelector('#' + tab.getAttribute('aria-controls')).hidden = !selected;
+    });
+    filters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.topic === state.topic)));
+    notes.forEach(note => { note.hidden = state.topic !== 'all' && note.dataset.noteTopic !== state.topic; });
+    const visibleCount = notes.filter(note => !note.hidden).length;
+    root.querySelector('#wn-filter-status').textContent = state.topic === 'all' ? 'This mockup shows five study notes.' : state.topic + ' · sample posts: ' + visibleCount;
+  }
+  variantButtons.forEach(button => button.addEventListener('click', () => { state.variant = button.dataset.variantTarget; render(); }));
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => { state.tab = tab.id; render(); });
+    tab.addEventListener('keydown', event => {
+      let next;
+      if (event.key === 'ArrowRight') next = (index + 1) % tabs.length;
+      else if (event.key === 'ArrowLeft') next = (index + tabs.length - 1) % tabs.length;
+      else if (event.key === 'Home') next = 0;
+      else if (event.key === 'End') next = tabs.length - 1;
+      else return;
+      event.preventDefault(); tabs[next].focus(); tabs[next].click();
+    });
+  });
+  filters.forEach(button => button.addEventListener('click', () => { state.topic = button.dataset.topic; render(); }));
+  render();
+})();
+</script>
+</body>
+</html>

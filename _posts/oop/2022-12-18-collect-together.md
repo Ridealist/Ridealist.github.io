@@ -1,7 +1,7 @@
 ---
 published: true
 layout: posts
-title: '[객체지향의 사실과 오해] Ch7. 함께 모으기'
+title: '[The Essence and Misconceptions of Object-Oriented Programming] Ch. 7. Putting It All Together'
 categories: 
   - oop
 toc: true
