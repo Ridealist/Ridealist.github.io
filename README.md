@@ -15,8 +15,9 @@ Source of [ridealist.github.io](https://ridealist.github.io): an academic homepa
     2. [Footer](#footer)
     3. [Home page and news](#home-page-and-news)
     4. [Publications](#publications)
-    5. [Blog](#blog)
-    6. [CV](#cv)
+    5. [Study & Notes](#study--notes)
+    6. [Blog](#blog)
+    7. [CV](#cv)
 3. [Development](#development)
 4. [Deployment](#deployment)
 5. [Credits](#credits)
@@ -27,7 +28,9 @@ Source of [ridealist.github.io](https://ridealist.github.io): an academic homepa
 | Page | Source | Content |
 |---|---|---|
 | Home `/` | `index.md` | Intro text, profile photo, News |
+| Current Projects `/projects/` | `projects.md` | Selected research systems from `_data/projects.yml` |
 | Publications `/publications/` | `publications.md` | Generated from `_data/publications.yml` |
+| Study & Notes `/work-notes/` | `work-notes.html` | Project/research history, study groups, and study notes |
 | Blog `/blog/` | `blog.md` | Posts in `_posts/`, grouped by year, with a category filter |
 | CV `/cv/` | `cv.md` | Loads the latest Google Docs PDF with zoom and a heading outline |
 
@@ -51,8 +54,8 @@ header:
       url: /
     - name: Publications
       url: /publications/
-    - name: Blog
-      url: /blog/
+    - name: Study & Notes
+      url: /work-notes/
     - name: CV
       url: /cv/
 ```
@@ -115,6 +118,18 @@ conferences:
         url: "https://doi.org/..."
 ```
 
+### Study & Notes
+
+`/work-notes/` combines historical project/research activities, study groups, and the existing posts in three tabs. Projects are the default view. Direct links use `#studies`, `#notes`, a post category such as `#hci`, or an activity ID such as `#teameet`. Without JavaScript, all three sections remain readable.
+
+- Edit `_data/work.yml` to update project/research and study-group entries. Entries appear in the written order, newest start date first. `content` accepts Markdown; `links` contains external or site links; `materials` contains local attachment links.
+- Keep representative research systems on `Current Projects`; `Study & Notes` records participation, roles, implementation, and learning history. Related papers link to existing publication entries.
+- Existing post URLs, content, comments, and the `/blog/` archive are preserved. Both lists use `_includes/study-notes.html` and the same category filter.
+- Selected Notion attachments are copied into `assets/files/work-notes/`. The original `Private & Shared/` export is ignored by Git and excluded from Jekyll. The missing `Untitled 4–6` images and excluded AI challenge PPTX have no generated links.
+- Historical descriptions do not claim that old prototypes are still operating or repeat outdated manuscript-review status. External service availability and attachment contents have not been re-audited.
+
+Validation: Jekyll build, internal references, Node/Python checks, and Chrome desktop/375px mobile checks for tabs, category filtering, details, menus, and post navigation. The existing `multi-categorical-classification` post has missing notebook images and retains its CI exception; original post content is preserved.
+
 ### Blog
 
 Posts live in `_posts/` (subfolders are fine) as `YYYY-MM-DD-title.md`. Post URLs are `/<category>/<title>/`.
@@ -131,7 +146,7 @@ comments: false  # optional: comments (utterances) are on by default
 ```
 
 - Category display names (e.g. `llm` → "LLM") are set in `_data/categories.yml`. A category not listed there is shown as its slug.
-- Clicking a category opens a filtered list at `/blog/#<category>`.
+- Post category links open `/work-notes/#<category>`. Existing `/blog/#<category>` links continue to work.
 - Comments use [utterances](https://utteranc.es/) and are stored as issues in this repository.
 
 ### CV
@@ -165,11 +180,11 @@ bundle exec jekyll build
 bundle exec htmlproofer _site --disable-external --ignore-files "/multi-categorical-classification/"
 ```
 
-The CV checks use Python and Node.js 22+ without installed packages:
+The CV and navigation checks use Python and Node.js 22+ without installed packages:
 
 ```sh
 python3 -B -m unittest discover -s tests -p 'test_*.py'
-node --test tests/cv.test.cjs
+node --test tests/*.test.cjs
 ```
 
 | Path | Purpose |
@@ -178,6 +193,7 @@ node --test tests/cv.test.cjs
 | `_includes/` | Head, header, footer, news table, publication entry |
 | `_sass/`, `assets/css/main.scss` | Styles; colors and fonts are variables at the top of `main.scss` |
 | `assets/js/site.js` | Mobile menu, table of contents, blog category filter |
+| `assets/js/work-notes.js` | Accessible tabs, history navigation, category/activity deep links |
 
 ## Deployment
 
