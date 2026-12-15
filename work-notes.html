@@ -1,0 +1,42 @@
+---
+layout: page
+title: Study & Notes
+permalink: /work-notes/
+hide_title: true
+seo_description: "Junbo Koh’s projects, research, study groups, and study notes."
+---
+<div class="work-notes" data-work-notes>
+  <header class="work-intro">
+    <h1>Study &amp; Notes</h1>
+    <p>Notes on what I’ve built, researched, and learned.</p>
+  </header>
+
+  <nav class="work-tabs" aria-label="Study and notes sections" data-work-tabs>
+    <a id="tab-projects" href="#projects" data-work-tab>Projects &amp; Research <span>{{ site.data.work.projects.size }}</span></a>
+    <a id="tab-studies" href="#studies" data-work-tab>Study Groups <span>{{ site.data.work.studies.size }}</span></a>
+    <a id="tab-notes" href="#notes" data-work-tab>Study Notes <span>{{ site.posts.size }}</span></a>
+  </nav>
+
+  <section id="projects" data-work-panel aria-labelledby="tab-projects">
+    <h2 class="work-panel-heading">Projects &amp; Research</h2>
+    <p class="work-panel-intro">My roles in projects ranging from AI research in education to product planning and development.</p>
+    {% for entry in site.data.work.projects %}
+      {% include work-entry.html entry=entry %}
+    {% endfor %}
+  </section>
+
+  <section id="studies" data-work-panel aria-labelledby="tab-studies">
+    <h2 class="work-panel-heading">Study Groups</h2>
+    <p class="work-panel-intro">Groups where we studied, experimented, and shared what we learned.</p>
+    {% for entry in site.data.work.studies %}
+      {% include work-entry.html entry=entry %}
+    {% endfor %}
+  </section>
+
+  <section id="notes" data-work-panel aria-labelledby="tab-notes">
+    <h2 class="work-panel-heading">Study Notes</h2>
+    <p class="work-panel-intro">Concepts, implementation notes, and reflections from my studies.</p>
+    {% include study-notes.html all_hash="#notes" %}
+  </section>
+</div>
+<script src="{{ '/assets/js/work-notes.js' | relative_url }}" defer></script>

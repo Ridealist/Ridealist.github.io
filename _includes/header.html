@@ -17,8 +17,8 @@
             {%- if page.url == "/" %}{% assign is_active = true %}{% endif %}
           {%- elsif page.url contains item.url %}
             {%- assign is_active = true %}
-          {%- elsif item.url == "/blog/" and page.collection == "posts" %}
-            {%- assign is_active = true %}
+          {%- elsif item.url == "/work-notes/" %}
+            {%- if page.collection == "posts" or page.url == "/blog/" %}{% assign is_active = true %}{% endif %}
           {%- endif %}
           <a class="page-link{% if is_active %} is-active{% endif %}" href="{{ item_url }}">{{ item.name }}</a>
         {%- endfor %}
