@@ -2,6 +2,9 @@
 # `text` supports Markdown, e.g. "Paper accepted to [CHI 2026](https://chi2026.acm.org/)!"
 # Only the month is shown; within a month, a later day is listed first.
 items:
+  - date: 2026-12-20
+    text: "Our team won the **Learning Scientist Award (Student Research Category)** from SNU’s Learning Sciences Research Institute for outstanding work in its Learning Sciences Research Support Program 🏆"
+
   - date: 2026-11-01
     text: "Led an open class for English speaking using my \"TBLT-Agent\" app to foster students’ L2 communicative competence 🗣️"
 

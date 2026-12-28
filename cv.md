@@ -2,6 +2,8 @@
 layout: default
 title: CV
 permalink: /cv/
+noindex: true
+sitemap: false
 ---
 {%- assign cv = site.data.profile.cv -%}
 {%- if cv.google_doc %}

@@ -14,6 +14,7 @@
   {%- assign page_image = page.og_image | default: site.og_image | default: site.data.profile.avatar -%}
 
   <title>{{ page_title | escape }}</title>
+  {% if page.noindex %}<meta name="robots" content="noindex">{% endif %}
   <meta name="description" content="{{ page_description | escape }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
 
